@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Flower, CSS + JS</title>
+  <link rel="stylesheet" href="https://public.codepenassets.com/css/reset-2.0.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="main-content">
+  <div class="container" id="start-btn-container">
+    <button id="start-btn" class="button"></button>
+  </div>
+  <audio id="bg-music" src="Lana.mp3" preload="none"></audio>
+  <canvas id="galaxy-canvas" style="display:none;opacity:0;will-change:opacity;position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:10;"></canvas>
+  <div class="wrapper" style="display:none;">
+      <div class="flower"></div>
+  </div>
+  <div class="flower-message" style="display:none;"></div>
+</div>
+<!-- Contenedor para las letras de la canción -->
+<div id="lyrics-container" style="position:fixed; bottom:20px; left:0; width:100%; text-align:center; color:red; font-family:Arial,sans-serif; font-size:24px; font-weight:bold; text-shadow:0 0 10px rgba(0,0,0,0.7); z-index:1000; pointer-events:none; display:none; opacity:0.8;"></div>
+<!-- partial -->
+<script src="main.js" defer></script>
+</body>
+</html>
